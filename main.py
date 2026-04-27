@@ -1,11 +1,11 @@
-# Incoming recon file — ingestion
-# Grab the account IDs — part of validation setup
-# Query SQL for closed accounts — validation
-# Remove closed ones — transformation
-# Keep clean ones, insert into DB — loading
-# Archive the recon file — archive
-# Produce amended file and report — output
-# Tell operator what happened — summary
+# Incoming recon file: ingestion
+# Grab the account IDs: part of validation setup
+# Query SQL for closed accounts: validation
+# Remove closed ones: transformation
+# Keep clean ones, insert into DB: loading
+# Archive the recon file: archive
+# Produce amended file and report: output
+# Tell operator what happened: summary
 
 #SECTION 1: IMPORTS
 import csv
@@ -27,7 +27,7 @@ RECON_FILE_PATTERN = "recon_file_*.csv"
 #SECTION 3: INGESTION — watch drop_zone, detect file arrival, pick it up
 # if empty, watchdog safety net, log warning, exit
 # if more than one, ambiguous, alert operator, exit
-# if one, happy > proceed! :D
+# if one, happy > proceed
 files = glob.glob(os.path.join(DROP_ZONE, RECON_FILE_PATTERN))
 
 if not files:
