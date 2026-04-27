@@ -1,0 +1,6 @@
+account_id,agency,client
+ACC001,Agency One,CLIENT_A
+ACC003,Agency Two,CLIENT_B
+ACC005,Agency One,CLIENT_A
+ACC006,Agency Three,CLIENT_C
+ACC002,Agency One,CLIENT_A

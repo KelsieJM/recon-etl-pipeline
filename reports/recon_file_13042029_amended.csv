@@ -1,0 +1,5 @@
+account_id,agency,client,balance
+ACC001,Agency One,CLIENT_A,1500.00
+ACC003,Agency Two,CLIENT_B,800.00
+ACC005,Agency One,CLIENT_A,950.00
+ACC006,Agency Three,CLIENT_C,3100.00
