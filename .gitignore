@@ -1,0 +1,22 @@
+# Mac system files
+.DS_Store
+**/.DS_Store
+
+# Database
+database/*.db
+
+# Drop zone data files
+drop_zone/*.csv
+
+# Processed files
+processed/*.csv
+
+# Reports output
+reports/*.csv
+
+# Run log
+run_log.csv
+
+# Python cache
+__pycache__/
+*.pyc

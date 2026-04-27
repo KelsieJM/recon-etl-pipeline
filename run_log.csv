@@ -1,7 +1,0 @@
-timestamp,filename,total_rows,removed_rows,clean_rows,status,duration_seconds
-2026-04-14 20:20:57,drop_zone/recon_file_13042026.csv,7,3,4,ROWS_REMOVED,0.01
-2026-04-15 07:15:05,drop_zone/recon_file_13042029.csv,7,3,4,ROWS_REMOVED,0.01
-2026-04-15 07:35:52,drop_zone/recon_file_1304288.csv,7,3,4,ROWS_REMOVED,0.02
-2026-04-16 13:05:28,drop_zone/recon_file_13042029.csv,7,3,4,ROWS_REMOVED,0.0
-2026-04-16 14:09:39,drop_zone/recon_file_13042029.csv,7,3,4,ROWS_REMOVED,0.0
-2026-04-27 14:33:19,drop_zone/recon_file_27042026.csv,5,1,4,ROWS_REMOVED,0.0
